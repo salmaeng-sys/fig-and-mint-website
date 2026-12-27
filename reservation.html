@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reservation | Fig &amp; Mint Café</title>
+  <meta name="description" content="Book a table at Fig and Mint by choosing a date and number of guests.">
+  <link rel="icon" href="images/logo.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">Fig &amp; Mint</a>
+    <button id="menuBtn" aria-expanded="false">Menu</button>
+    <nav id="nav"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a><a href="reservation.html" aria-current="page">Reserve</a><a href="contact.html">Contact</a></nav>
+    <button id="themeBtn">Dark mode</button>
+  </header>
+  <main>
+<h1>Reserve a table</h1><p>Fill in your details. This demo form does not send data anywhere.</p>
+<form id="form" novalidate>
+<label>Name<input name="name" required></label><small></small>
+<label>Email<input name="email" type="email" required></label><small></small>
+<label>Date<input name="date" type="date" required></label><small></small>
+<label>Guests (1 to 10)<input name="guests" type="number" required></label><small></small>
+<button class="btn">Reserve table</button>
+<p id="success" role="status"></p></form>
+  </main>
+  <footer>
+    <p>Fig &amp; Mint Café, a student project.</p>
+    <nav><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="about.html">About</a><a href="reservation.html" aria-current="page">Reserve</a><a href="contact.html">Contact</a></nav>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

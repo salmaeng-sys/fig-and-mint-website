@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu | Fig &amp; Mint Café</title>
+  <meta name="description" content="Drinks, food and sweets at Fig and Mint, with prices in Egyptian pounds.">
+  <link rel="icon" href="images/logo.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Karla:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">Fig &amp; Mint</a>
+    <button id="menuBtn" aria-expanded="false">Menu</button>
+    <nav id="nav"><a href="index.html">Home</a><a href="menu.html" aria-current="page">Menu</a><a href="about.html">About</a><a href="reservation.html">Reserve</a><a href="contact.html">Contact</a></nav>
+    <button id="themeBtn">Dark mode</button>
+  </header>
+  <main>
+<h1>Menu</h1>
+<div class="tools"><button data-filter="all" class="on">All</button><button data-filter="drinks">Drinks</button><button data-filter="food">Food</button><button data-filter="sweets">Sweets</button>
+<label>Search <input id="search" type="search" placeholder="e.g. fig"></label></div>
+<div class="grid"><article class="item" data-cat="drinks"><h3>Mint tea</h3><p>35 EGP</p></article><article class="item" data-cat="drinks"><h3>Spanish latte</h3><p>80 EGP</p></article><article class="item" data-cat="drinks"><h3>Fig smoothie</h3><p>90 EGP</p></article><article class="item" data-cat="food"><h3>Baladi breakfast</h3><p>140 EGP</p></article><article class="item" data-cat="food"><h3>Halloumi sandwich</h3><p>120 EGP</p></article><article class="item" data-cat="sweets"><h3>Fig tart</h3><p>95 EGP</p></article><article class="item" data-cat="sweets"><h3>Om Ali</h3><p>85 EGP</p></article></div><p id="empty" hidden>No dishes match. Try another word or choose All.</p>
+<img src="images/tart.jpg" alt="A round fig tart seen from above" width="600" height="450">
+  </main>
+  <footer>
+    <p>Fig &amp; Mint Café, a student project.</p>
+    <nav><a href="index.html">Home</a><a href="menu.html" aria-current="page">Menu</a><a href="about.html">About</a><a href="reservation.html">Reserve</a><a href="contact.html">Contact</a></nav>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
